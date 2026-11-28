@@ -67,9 +67,7 @@ var ob_glow: int = 0
 var ob_bounce: int = 0
 var ob_pink: int = 0
 var ob_gravity: int = 0
-var ob_reflective: int = 0
-var ob_magnetic_plus: int = 0
-var ob_magnetic_minus: int = 0
+var ob_earth: int = 0
 var ob_size_multiply: int = 0
 var ob_size_divide: int = 0
 
@@ -326,10 +324,13 @@ func update_appearance() -> void:
 	#$Head/SpringArm3D.spring_length = ob_size_difference * 1.5
 	
 	if collider.shape.height < 1.8:
+		position = position + Vector3(0.0, 0.5, 0.0)
 		$Head.position = Vector3( 0.0, 1.8, 0.0)
 	elif collider.shape.height > 1.8:
+		position = position + Vector3(0.0, 0.5, 0.0)
 		$Head.position = Vector3( 0.0, 1.8, 0.0)
 	elif collider.shape.height > 0.9:
+		position = position + Vector3(0.0, 0.5, 0.0)
 		$Head.position = Vector3( 0.0, 1.8, 0.0)
 
 		

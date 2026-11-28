@@ -23,9 +23,7 @@ var ob_glow: int = 0
 var ob_bounce: int = 0
 var ob_pink: int = 0
 var ob_gravity: int = 0
-var ob_reflective: int = 0
-var ob_magnetic_plus: int = 0
-var ob_magnetic_minus: int = 0
+var ob_earth: int = 0
 var ob_size_multiply: int = 0
 var ob_size_divide: int = 0
 
@@ -86,6 +84,7 @@ func set_ob(spec_new: String, type_con: int) -> void:
 	ob_gravity = 0
 	ob_size_multiply = 0
 	ob_size_divide = 0
+	ob_earth = 0
 	
 	mass = ob_size * ob_size
 	
