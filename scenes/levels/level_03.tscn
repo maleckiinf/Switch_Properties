@@ -12,6 +12,10 @@
 [ext_resource type="PackedScene" uid="uid://b68yfu12e8vxd" path="res://scenes/interactables/light_block.tscn" id="12_ies7a"]
 [ext_resource type="PackedScene" uid="uid://b2kjd7fnvycix" path="res://scenes/UI/bottom_panel.tscn" id="13_kx1rr"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_foqc1"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_dkd5g"]
+
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_nsrm0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -219,10 +223,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, -9, 9)
 
 [node name="Box" parent="Entities" unique_id=1245967893 groups=["rigid_boxes"] instance=ExtResource("11_lky54")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.311822, -6.0199203, -5.536843)
+physics_material_override = SubResource("PhysicsMaterial_foqc1")
 specs = Array[String](["PINK", "GLOW", "GLOW"])
 
 [node name="Box2" parent="Entities" unique_id=1309963547 groups=["rigid_boxes"] instance=ExtResource("11_lky54")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.753566, -8.457823, 9.080679)
+physics_material_override = SubResource("PhysicsMaterial_dkd5g")
 specs = Array[String](["BOUNCE", "-", "GLOW"])
 
 [node name="Lighting" type="Node" parent="." unique_id=1305953467]

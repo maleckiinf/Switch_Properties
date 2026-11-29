@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cmubyw4gow56a" path="res://scripts/game.gd" id="1_pwpgl"]
 [ext_resource type="PackedScene" uid="uid://bni2ibwwbcp4e" path="res://scenes/interactables/poster.tscn" id="2_sppnv"]
 [ext_resource type="Texture2D" uid="uid://8b5gk1cu54e0" path="res://images/lock.png" id="3_sppnv"]
-[ext_resource type="Texture2D" uid="uid://cuoc4dll45hcf" path="res://images/lock_stand.png" id="4_cdd1g"]
+[ext_resource type="Texture2D" uid="uid://bo7nvu2tx01xt" path="res://images/lock_stand.png" id="4_cdd1g"]
 [ext_resource type="PackedScene" uid="uid://bi2h7xu8ecfpb" path="res://scenes/interactables/wall_block.tscn" id="5_gbsts"]
 [ext_resource type="PackedScene" uid="uid://dgo0pr8smftg" path="res://scenes/interactables/bunker_frame.tscn" id="6_3d6ih"]
 [ext_resource type="PackedScene" uid="uid://biyxpmolrmmn0" path="res://scenes/interactables/bunker_door.tscn" id="7_6sve2"]
@@ -18,10 +18,16 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ejjlu"]
 albedo_texture = ExtResource("3_sppnv")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gbsts"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sppnv"]
 albedo_texture = ExtResource("4_cdd1g")
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7gy4l"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_sppnv"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cdd1g"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ejjlu"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_nsrm0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -50,7 +56,7 @@ material_override = SubResource("StandardMaterial3D_ejjlu")
 
 [node name="Poster2" parent="Environment" unique_id=180950111 instance=ExtResource("2_sppnv")]
 transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, -1, -17, -7, -3)
-material_override = SubResource("StandardMaterial3D_gbsts")
+material_override = SubResource("StandardMaterial3D_sppnv")
 
 [node name="outside_wall_block" parent="Environment" unique_id=1605564672 instance=ExtResource("5_gbsts")]
 transform = Transform3D(1.000589, 0, 0, 0, 1.000589, 0, 0, 0, 1.000589, -0.0049250126, -0.014863014, 0.0015015602)
@@ -121,17 +127,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.5, -7)
 
 [node name="RigidBox2" parent="Entities" unique_id=1309963547 groups=["rigid_boxes"] instance=ExtResource("10_64yx1")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.06735277, -2.7286434, 6.9253535)
-physics_material_override = SubResource("PhysicsMaterial_7gy4l")
+physics_material_override = SubResource("PhysicsMaterial_sppnv")
 specs = Array[String](["-", "LOCK", "-"])
 
 [node name="RigidBox3" parent="Entities" unique_id=1078610994 groups=["rigid_boxes"] instance=ExtResource("10_64yx1")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.06735277, 2.4970684, 0.004149556)
-physics_material_override = SubResource("PhysicsMaterial_7gy4l")
+physics_material_override = SubResource("PhysicsMaterial_cdd1g")
 specs = Array[String](["-", "LOCK", "-"])
 
 [node name="RigidBox4" parent="Entities" unique_id=1116827673 groups=["rigid_boxes"] instance=ExtResource("10_64yx1")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.625986, 6.422188, -7.141508)
-physics_material_override = SubResource("PhysicsMaterial_7gy4l")
+physics_material_override = SubResource("PhysicsMaterial_ejjlu")
 specs = Array[String](["BOUNCE", "LOCK", "-"])
 
 [node name="Lighting" type="Node" parent="." unique_id=1305953467]
