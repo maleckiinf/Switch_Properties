@@ -132,13 +132,13 @@ specs = Array[String](["BOUNCE", "-", "-"])
 [node name="RigidBox2" parent="Entities" unique_id=1309963547 groups=["rigid_boxes"] instance=ExtResource("10_fy4m5")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.2673416, 0.3761258, -3.023775)
 physics_material_override = SubResource("PhysicsMaterial_iav0o")
-specs = Array[String](["GRAVITY", "GRAVITY", "-"])
+specs = Array[String](["LOCK", "LOCK", "-"])
 
 [node name="PressurePlate1" parent="Entities" unique_id=1716459305 groups=["pressure_plates"] instance=ExtResource("11_tavyg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, -9, 7)
 
 [node name="PressurePlate2" parent="Entities" unique_id=522417049 groups=["pressure_plates"] instance=ExtResource("11_tavyg")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 6, -5, 14)
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 14, -5, 8)
 
 [node name="Lighting" type="Node" parent="." unique_id=1305953467]
 

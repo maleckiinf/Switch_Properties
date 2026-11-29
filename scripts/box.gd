@@ -106,13 +106,13 @@ func update_spec( spec: String) -> void:
 		"PINK":
 			ob_pink += 1 
 			
-		"GRAVITY":
+		"LOCK":
 			ob_gravity += 1 
 			
-		"SIZE_MULTIPLY":
+		"MULTIPLY":
 			ob_size_multiply += 1
 			
-		"SIZE_DIVIDE":
+		"DIVIDE":
 			ob_size_divide += 1
 			
 		"EARTH":

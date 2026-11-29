@@ -108,7 +108,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.35542, -8.893237, 5.96597
 [node name="RigidBox1" parent="Entities" unique_id=903340787 groups=["rigid_boxes"] instance=ExtResource("10_fy4m5")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.145653, -6.857741, -6.3647656)
 physics_material_override = SubResource("PhysicsMaterial_tdc43")
-specs = Array[String](["GRAVITY", "GRAVITY", "GRAVITY"])
+specs = Array[String](["LOCK", "LOCK", "LOCK"])
 
 [node name="RigidBox2" parent="Entities" unique_id=1309963547 groups=["rigid_boxes"] instance=ExtResource("10_fy4m5")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.8543472, -6.857741, -6.364765)
