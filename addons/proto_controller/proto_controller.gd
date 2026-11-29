@@ -281,6 +281,10 @@ func update_appearance() -> void:
 	# Update material
 	var material := mesh.get_surface_override_material(0)
 	
+	# EARTH
+	if ob_earth > 0:
+		get_tree().change_scene_to_file("res://scenes/UI/main_menu_end.tscn")
+	
 	# PINK
 	if ob_pink == 1:
 		ob_color = Color.PINK
