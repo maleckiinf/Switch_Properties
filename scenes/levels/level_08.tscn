@@ -156,7 +156,7 @@ specs = Array[String](["BOUNCE", "BOUNCE", "-"])
 [node name="RigidBox9" parent="Entities" unique_id=254789922 groups=["rigid_boxes"] instance=ExtResource("10_dokr0")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.854347, -7.857741, -0.36476517)
 physics_material_override = SubResource("PhysicsMaterial_bxvfk")
-specs = Array[String](["-", "EARTH", "-"])
+specs = Array[String](["EARTH", "EARTH", "EARTH"])
 
 [node name="PressurePlate2" parent="Entities" unique_id=1716459305 groups=["pressure_plates"] instance=ExtResource("11_6trqr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -9, 0)

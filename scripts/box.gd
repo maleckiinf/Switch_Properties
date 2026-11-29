@@ -114,6 +114,9 @@ func update_spec( spec: String) -> void:
 			
 		"SIZE_DIVIDE":
 			ob_size_divide += 1
+			
+		"EARTH":
+			ob_earth += 1
 
 # ==================================================
 # VISUALS
@@ -124,6 +127,7 @@ func update_appearance() -> void:
 	# Update material
 	var material := mesh.get_surface_override_material(0)
 
+	
 
 	# PINK
 	if ob_pink == 1:
@@ -134,6 +138,11 @@ func update_appearance() -> void:
 		ob_color = Color.DEEP_PINK
 	else:
 		ob_color = Color.ORANGE
+		
+	# EARTH
+	if ob_earth > 0:
+		ob_color = Color.SADDLE_BROWN
+		
 	
 	# GLOW
 	var vector_glow = ob_glow * 2
@@ -166,6 +175,7 @@ func update_appearance() -> void:
 		material.albedo_color = ob_color
 		material.emission = ob_color
 		omni_light_3d.light_color = ob_color
+		
 		
 
 	# Update label
