@@ -112,8 +112,9 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	
 	# Menu scene
-	if Input.is_action_just_pressed("Menu"):
+	if Input.is_action_just_pressed("Menu") or ob_earth > 0 :
 		get_tree().change_scene_to_file("res://scenes/UI/main_menu.tscn")
+		
 	
 	# Reset scene
 	if Input.is_action_just_pressed("Reset"):
@@ -239,6 +240,7 @@ func set_ob(spec_new: String) -> void:
 	ob_gravity = 0
 	ob_size_multiply = 0
 	ob_size_divide = 0
+	ob_earth = 0
 	
 	for i in specs:
 		update_spec(i)
@@ -265,6 +267,10 @@ func update_spec( spec: String) -> void:
 			
 		"SIZE_DIVIDE":
 			ob_size_divide += 1
+			
+		"EARTH":
+			ob_earth += 1
+			
 
 # ==================================================
 # VISUALS
@@ -274,8 +280,7 @@ func update_appearance() -> void:
 
 	# Update material
 	var material := mesh.get_surface_override_material(0)
-
-
+	
 	# PINK
 	if ob_pink == 1:
 		ob_color = Color.PINK
@@ -317,20 +322,17 @@ func update_appearance() -> void:
 		
 	# SIZE
 	var ob_size_difference: float = (ob_size_multiply - ob_size_divide)
-	
 	ob_size_difference = (2 ** ob_size_difference) * 1.8
 	collider.shape.height = ob_size_difference
-	#$Head.position = Vector3( 0.0, ob_size_difference, 0.0)
-	#$Head/SpringArm3D.spring_length = ob_size_difference * 1.5
+	
+	if ob_size > 1.0:
+		position = position + Vector3(0.0, 0.5, 0.0)
 	
 	if collider.shape.height < 1.8:
-		position = position + Vector3(0.0, 0.5, 0.0)
 		$Head.position = Vector3( 0.0, 1.8, 0.0)
 	elif collider.shape.height > 1.8:
-		position = position + Vector3(0.0, 0.5, 0.0)
 		$Head.position = Vector3( 0.0, 1.8, 0.0)
 	elif collider.shape.height > 0.9:
-		position = position + Vector3(0.0, 0.5, 0.0)
 		$Head.position = Vector3( 0.0, 1.8, 0.0)
 
 		
