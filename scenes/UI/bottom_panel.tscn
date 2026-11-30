@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://b2kjd7fnvycix"]
 
 [ext_resource type="Script" uid="uid://cvqnmxqfvgbjb" path="res://scenes/UI/bottom_panel.gd" id="1_cwfdd"]
+[ext_resource type="Texture2D" uid="uid://cft6veyv4wfj7" path="res://images/E_ARROW.png" id="2_t7trk"]
+[ext_resource type="Texture2D" uid="uid://b5j1v6cq03ps" path="res://images/Q_ARROW.png" id="3_jb3e3"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_t7trk"]
 font_size = 40
@@ -82,3 +84,13 @@ grow_horizontal = 2
 grow_vertical = 2
 label_settings = SubResource("LabelSettings_cyaf1")
 uppercase = true
+
+[node name="EArrow" type="Sprite2D" parent="WideBottom" unique_id=403488151]
+position = Vector2(1235, 152.68005)
+scale = Vector2(0.66, 0.64666665)
+texture = ExtResource("2_t7trk")
+
+[node name="QArrow" type="Sprite2D" parent="WideBottom" unique_id=521979455]
+position = Vector2(672.99994, 149.68005)
+scale = Vector2(0.71333355, 0.685)
+texture = ExtResource("3_jb3e3")
