@@ -56,25 +56,18 @@ material_override = SubResource("StandardMaterial3D_excbq")
 
 [node name="outside_wall_block" parent="Environment" unique_id=1605564672 instance=ExtResource("5_e6lid")]
 transform = Transform3D(1.000589, 0, 0, 0, 1.000589, 0, 0, 0, 1.000589, -0.0049250126, -0.014863014, 0.0015015602)
-size = Vector3(50, 20, 30)
 metadata/_edit_lock_ = true
 
 [node name="subtraction" parent="Environment/outside_wall_block" unique_id=248252989 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, 0, -4.4999027, 0)
-operation = 2
-size = Vector3(28, 9, 28)
 metadata/_edit_lock_ = true
 
 [node name="subtraction2" parent="Environment/outside_wall_block" unique_id=983294720 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, -19.000244, -6.9997597, 1.9999341)
-operation = 2
-size = Vector3(8, 4, 10)
 metadata/_edit_lock_ = true
 
 [node name="subtraction3" parent="Environment/outside_wall_block" unique_id=343122049 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, 19.477356, -6.999765, -7.7440376e-07)
-operation = 2
-size = Vector3(9, 4, 6)
 metadata/_edit_lock_ = true
 
 [node name="subtraction_door" type="CSGBox3D" parent="Environment/outside_wall_block" unique_id=24519698]
@@ -89,30 +82,22 @@ size = Vector3(1, 2.559082, 3)
 
 [node name="subtraction4" parent="Environment/outside_wall_block" unique_id=1954350162 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, 5.999777, -12.999599, 7.4997544)
-size = Vector3(18, 8, 15)
 metadata/_edit_lock_ = true
 
 [node name="subtraction5" parent="Environment/outside_wall_block" unique_id=2115874501 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, 3.9998555, -10.999677, 7.499753)
-operation = 2
-size = Vector3(12, 6, 13)
 metadata/_edit_lock_ = true
 
 [node name="subtraction6" parent="Environment/outside_wall_block" unique_id=1905072361 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, 4.999812, -12.9995985, 8.999704)
-size = Vector3(4, 8, 4)
 metadata/_edit_lock_ = true
 
 [node name="subtraction7" parent="Environment/outside_wall_block" unique_id=909527782 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.9999678, 0, 0, 0, 0.9999678, 11.999595, -10.999677, 11.9996)
-operation = 2
-size = Vector3(4, 6, 4)
 metadata/_edit_lock_ = true
 
 [node name="subtraction8" parent="Environment/outside_wall_block" unique_id=862024377 instance=ExtResource("5_e6lid")]
 transform = Transform3D(0.9999678, 0, 0, 0, 0.49847052, 0.8668668, 0, -0.8668668, 0.49847052, 11.99959, -8.365002, 5.991795)
-operation = 2
-size = Vector3(4, 14, 4)
 
 [node name="Bunker Door" parent="Environment/outside_wall_block" unique_id=508301085 instance=ExtResource("6_3g50r")]
 transform = Transform3D(-2.1842826e-08, 0, -0.49970546, 0, 0.49970546, 0, 0.49970546, 0, -2.1842826e-08, -14.486513, -8.979841, -0.0015006763)
