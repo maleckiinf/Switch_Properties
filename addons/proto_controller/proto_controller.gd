@@ -330,7 +330,7 @@ func update_appearance() -> void:
 	collider.shape.height = ob_size_difference
 	
 	if ob_size > 1.0:
-		position = position + Vector3(0.0, 0.5, 0.0)
+		position = position + Vector3(0.0, 1.0, 0.0)
 	
 	if collider.shape.height < 1.8:
 		$Head.position = Vector3( 0.0, 1.8, 0.0)

@@ -5,7 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://b5j1v6cq03ps" path="res://images/Q_ARROW.png" id="3_jb3e3"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_t7trk"]
-font_size = 40
+font_size = 70
+font_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_cwfdd"]
 font_size = 70
@@ -53,7 +54,7 @@ uppercase = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.25
-anchor_top = 0.3
+anchor_top = 0.25
 anchor_right = 0.25
 anchor_bottom = 0.3
 grow_horizontal = 2
@@ -65,7 +66,7 @@ uppercase = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
-anchor_top = 0.3
+anchor_top = 0.25
 anchor_right = 0.5
 anchor_bottom = 0.3
 grow_horizontal = 2
@@ -77,7 +78,7 @@ uppercase = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.75
-anchor_top = 0.3
+anchor_top = 0.25
 anchor_right = 0.75
 anchor_bottom = 0.3
 grow_horizontal = 2
@@ -86,11 +87,11 @@ label_settings = SubResource("LabelSettings_cyaf1")
 uppercase = true
 
 [node name="EArrow" type="Sprite2D" parent="WideBottom" unique_id=403488151]
-position = Vector2(1207, 151.68005)
+position = Vector2(1326, 153.68005)
 scale = Vector2(0.4899998, 0.48333332)
 texture = ExtResource("2_t7trk")
 
 [node name="QArrow" type="Sprite2D" parent="WideBottom" unique_id=521979455]
-position = Vector2(696.00006, 148.68005)
+position = Vector2(592.00006, 150.68005)
 scale = Vector2(0.54666656, 0.5091666)
 texture = ExtResource("3_jb3e3")
