@@ -164,7 +164,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -3, 7)
 [node name="light_block4" parent="Lighting" unique_id=466384660 instance=ExtResource("12_w4kkx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -3, 7)
 
-[node name="light_block5" parent="Lighting" unique_id=1825651052 instance=ExtResource("12_w4kkx")]
+[node name="light_block5" parent="Lighting" unique_id=434400650 instance=ExtResource("12_w4kkx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, -5.3, 0)
 
 [node name="UI" type="Node" parent="." unique_id=420425141]
