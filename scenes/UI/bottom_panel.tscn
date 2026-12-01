@@ -8,13 +8,13 @@
 font_size = 40
 
 [sub_resource type="LabelSettings" id="LabelSettings_cwfdd"]
-font_size = 40
+font_size = 70
 
 [sub_resource type="LabelSettings" id="LabelSettings_4doru"]
-font_size = 40
+font_size = 70
 
 [sub_resource type="LabelSettings" id="LabelSettings_cyaf1"]
-font_size = 40
+font_size = 70
 
 [node name="BottomPanel" type="Control" unique_id=686628392]
 layout_mode = 3
@@ -86,11 +86,11 @@ label_settings = SubResource("LabelSettings_cyaf1")
 uppercase = true
 
 [node name="EArrow" type="Sprite2D" parent="WideBottom" unique_id=403488151]
-position = Vector2(1235, 152.68005)
-scale = Vector2(0.66, 0.64666665)
+position = Vector2(1207, 151.68005)
+scale = Vector2(0.4899998, 0.48333332)
 texture = ExtResource("2_t7trk")
 
 [node name="QArrow" type="Sprite2D" parent="WideBottom" unique_id=521979455]
-position = Vector2(672.99994, 149.68005)
-scale = Vector2(0.71333355, 0.685)
+position = Vector2(696.00006, 148.68005)
+scale = Vector2(0.54666656, 0.5091666)
 texture = ExtResource("3_jb3e3")
